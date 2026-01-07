@@ -1,4 +1,4 @@
-# 📊 FinData Intelligence: Advanced Data Engineering for Finance
+#  FinData Intelligence: Advanced Data Engineering for Finance
 
 [![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B.svg)](https://streamlit.io/)
@@ -8,7 +8,7 @@ Este projeto é uma plataforma de **Engenharia de Dados de ponta a ponta** focad
 
 ---
 
-## 🚀 Visão Geral da Arquitetura
+##  Visão Geral da Arquitetura
 
 O projeto utiliza a **Medallion Architecture** para garantir a qualidade e a linhagem dos dados:
 
@@ -16,7 +16,7 @@ O projeto utiliza a **Medallion Architecture** para garantir a qualidade e a lin
 2.  **Silver (Cleaned):** Limpeza, padronização de esquemas e conversão para formato **Parquet** (otimizado para leitura).
 3.  **Gold (Business/Analytics):** Cálculo de indicadores técnicos (RSI, Bollinger Bands, Volatilidade) e métricas de performance.
 
-### 🛠 Tecnologias Utilizadas
+### Tecnologias Utilizadas
 - **Linguagem:** Python
 - **Manipulação de Dados:** Pandas, NumPy
 - **Armazenamento:** Parquet, DuckDB (opcional para queries SQL rápidas)
@@ -26,7 +26,7 @@ O projeto utiliza a **Medallion Architecture** para garantir a qualidade e a lin
 
 ---
 
-## 📈 Funcionalidades Principais
+## Funcionalidades Principais
 
 - **Pipeline Automatizado:** Extração de múltiplos ativos (Ações, FIIs, Cripto).
 - **Engine de Analytics:**
@@ -38,7 +38,7 @@ O projeto utiliza a **Medallion Architecture** para garantir a qualidade e a lin
 
 ---
 
-## 🛠 Como Executar
+## Como Executar
 
 1. **Instale as dependências:**
    ```bash
@@ -64,7 +64,7 @@ O projeto utiliza a **Medallion Architecture** para garantir a qualidade e a lin
 
 ---
 
-## 👨‍💻 Autor
+## Autor
 
 **Bruno Almeida**
 *Engenheiro de Dados focado em soluções escaláveis e análise de mercado.*
