@@ -1,0 +1,10 @@
+pandas
+numpy
+yfinance
+sqlalchemy
+streamlit
+plotly
+python-dotenv
+pytest
+duckdb
+ta
